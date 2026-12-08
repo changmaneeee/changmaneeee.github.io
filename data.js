@@ -65,6 +65,29 @@ window.SITE = {
   // Featured projects: shown large, with images and key figures.
   featured: [
     {
+      "id": "uplink-command-verification",
+      "title": "Onboard verification of uplink commands",
+      "context": "Distributed Space Systems Lab (DSSL)",
+      "period": "Work in progress",
+      "role": "Concept stage",
+      "points": [
+        "Cryptographic authentication can accept an unauthorized command if a valid key is stolen or a trusted ground station is compromised. We are developing an onboard check that evaluates each uplink command before execution.",
+        "**Who sent it?** The satellite compares the received signal’s RF fingerprint with those of registered ground stations to check the transmitter independently of the command’s cryptographic credentials.",
+        "**Is it well-formed?** The satellite checks the command’s format and parameter values before processing it.",
+        "**Does it make sense now?** The satellite checks the command against its current state. It can hold an authenticated command if executing it at that moment would be unsafe.",
+        "The three checks inform one decision: execute, hold for re-confirmation, or block. The approach is designed for small satellites and adds a check alongside existing cryptographic protections.",
+        "A ground test bed is in preparation using our UHF ground stations and a software-defined radio (SDR) that emulates the satellite receiver."
+      ],
+      "figures": [],
+      "images": [
+        {
+          "src": "assets/img/uplink-command-verification-concept.png",
+          "alt": "Diagram: a registered ground station and an unauthorized transmitter send uplink commands to a satellite. Inside the satellite, three checks (who sent it, whether it is well-formed, whether it makes sense now) feed into a combined decision that executes, holds or blocks the command.",
+          "caption": "Concept of onboard command verification. Commands from registered and unauthorized transmitters pass through three onboard checks, whose results are combined into a single decision to execute, hold or block them."
+        }
+      ]
+    },
+    {
       id: "stream1",
       title: "STREAM-1 12U CubeSat",
       context: "KARI CubeSat Competition",
