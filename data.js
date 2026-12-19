@@ -223,7 +223,7 @@ window.SITE = {
       group: "Journal articles",
       items: [
         { text: "**C. Lee**, et al., “IoT-NTN with VLEO and LEO Satellite Constellations and LPWAN: A Comparative Study of LoRa, NB-IoT, and Mioty,” *Electronics*, 14(9), 1798, 2025.", link: "https://doi.org/10.3390/electronics14091798", linkLabel: "DOI" },
-        { text: "M. Kim†, **C. Lee**†, et al., “Real-Time Onboard AI for Remote Sensing: Cloud Detection,” *IEEE Geoscience and Remote Sensing Letters*, vol. 23, 6017205, 2026. († equal contribution)" }
+        { text: "**C. Lee**†, M. Kim†, et al., “Real-Time Onboard AI for Remote Sensing: Cloud Detection,” *IEEE Geoscience and Remote Sensing Letters*, vol. 23, 6017205, 2026. († equal contribution)" }
       ]
     },
     {
